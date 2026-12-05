@@ -1,0 +1,16 @@
+{
+  "title": "Periodic Trading Review",
+  "subtitle": "Systematic retrospective of trade decisions across weeks, months and quarters",
+  "periods": {
+    "weekly": "Weekly Review",
+    "monthly": "Monthly Review",
+    "quarterly": "Quarterly Review"
+  },
+  "checklist": {
+    "title": "Trading System Adherence Checklist",
+    "risk_management": "Compliance with daily and weekly risk thresholds",
+    "psychology": "Emotional equilibrium and avoidance of overtrading",
+    "rules": "Strict execution of validated entry and exit criteria"
+  },
+  "empty_state": "No reviews logged for this selected time window yet."
+}

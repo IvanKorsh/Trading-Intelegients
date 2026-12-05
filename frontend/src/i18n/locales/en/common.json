@@ -1,0 +1,121 @@
+{
+  "app": {
+    "title": "TRADING INTELLIGENCE",
+    "version": "V2",
+    "theme_classic": "Classic",
+    "theme_midnight": "Midnight Glass"
+  },
+  "nav": {
+    "analytics": "Analytics",
+    "journal": "Journal",
+    "ai": "AI Intelligence",
+    "review": "Review",
+    "workspace": "Workspace",
+    "import": "Import",
+    "editor": "Trade Editor"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "refresh": "Refresh",
+    "apply": "Apply",
+    "reset": "Reset",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading...",
+    "search": "Search...",
+    "filter": "Filter",
+    "view": "View",
+    "select": "Select",
+    "all": "All",
+    "understand_close": "Understood, close"
+  },
+  "status": {
+    "win": "Win",
+    "lose": "Lose",
+    "be": "BE",
+    "open": "Open",
+    "missed": "Missed",
+    "closed": "Closed",
+    "in_progress": "In Progress",
+    "draft": "Draft",
+    "active": "Active",
+    "completed": "Completed",
+    "failed": "Failed",
+    "profitable": "Profitable",
+    "losing": "Losing",
+    "neutral": "Neutral"
+  },
+  "direction": {
+    "long": "Long",
+    "short": "Short"
+  },
+  "time_filter": {
+    "all_time": "All Time",
+    "days_30": "30 Days",
+    "days_90": "90 Days",
+    "ytd": "YTD"
+  },
+  "metrics": {
+    "net_r": "Net Realized R",
+    "expectancy": "Expectancy",
+    "winrate": "Winrate",
+    "profit_factor": "Profit Factor",
+    "max_drawdown": "Max Drawdown",
+    "recovery_factor": "Recovery Factor",
+    "break_even_rate": "Break-even Rate",
+    "trades_count": "Trades",
+    "sample_size": "Sample Size"
+  },
+  "calendar": {
+    "weekdays": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "months": {
+      "jan": "January",
+      "feb": "February",
+      "mar": "March",
+      "apr": "April",
+      "may": "May",
+      "jun": "June",
+      "jul": "July",
+      "aug": "August",
+      "sep": "September",
+      "oct": "October",
+      "nov": "November",
+      "dec": "December"
+    }
+  },
+  "account": {
+    "selector_label": "Account:",
+    "all_accounts": "All Accounts",
+    "all_instruments": "All Instruments"
+  },
+  "errors": {
+    "generic": "An unexpected error occurred. Please try again.",
+    "network": "Server connection failed. Check your network.",
+    "not_found": "Requested resource was not found."
+  },
+  "trade_source": {
+    "label": "Trade Source",
+    "native": "Native",
+    "all": "All",
+    "imported": "Imported",
+    "native_hint": "Only trades created in V2 (current discipline evaluation)",
+    "all_hint": "All trades (native + imported)",
+    "imported_hint": "Historical trades imported from Notion",
+    "small_sample_badge": "Small Sample",
+    "small_sample_warning": "Small statistical sample (fewer than 20 trades). Metrics are preliminary."
+  }
+}

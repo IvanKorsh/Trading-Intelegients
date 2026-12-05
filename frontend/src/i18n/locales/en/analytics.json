@@ -1,0 +1,171 @@
+{
+  "subnav": {
+    "overview": "Overview",
+    "performance": "Performance",
+    "markets": "Markets",
+    "strategies": "Strategies",
+    "time": "Time",
+    "risk": "Risk",
+    "accounts": "Accounts",
+    "execution_metric_note": "Execution metrics based on exit date"
+  },
+  "notice": {
+    "about_data_btn": "About Data",
+    "about_data_tooltip": "Calculation methodology, historical fallback dates, and sample rules",
+    "historical_pill": "Historical data specifics ({{count}})",
+    "historical_tooltip": "Click to view historical trade date specifics",
+    "missing_date_pill": "No date: {{count}}",
+    "missing_date_tooltip": "{{count}} executions without confirmed dates excluded from timeline",
+    "modal_title": "About Data & Methodology",
+    "modal_subtitle": "Historical import specifics, chronology, and execution metrics methodology",
+    "chronology_title": "Chronology & Exit Dates",
+    "fallback_count_badge": "{{count}} fallback trades",
+    "chronology_desc": "In the primary Notion journal, most closed trades only recorded entry date (trade_date), while exit_date was absent. To ensure proper functioning of calendar, monthly dynamics and equity curve, the system applies a deterministic rule: for closed imported trades without exit date, entry date is used as effective analytics date.",
+    "actual_exit_label": "Actual exit_date:",
+    "actual_exit_val": "{{count}} trades",
+    "fallback_date_label": "Trade date (fallback):",
+    "fallback_date_val": "{{count}} trades",
+    "methodology_title": "Execution Metrics (Executions) by Close Date",
+    "methodology_desc": "All analytical indicators, win rate, expectancy, and equity curve are calculated at the individual execution level and sequenced by their close date (actual exit date or fallback). This ensures an objective view of every execution decision.",
+    "missing_alert_title": "Executions without confirmed date ({{count}})",
+    "missing_alert_desc": "The sample contains {{count}} native execution without a confirmed exit date. It is included in overall financial KPIs (Net R, Winrate), but excluded from the calendar and equity curve.",
+    "completeness_title": "Financial Results Integrity (R & PnL)",
+    "completeness_full": "100% complete",
+    "completeness_missing": "{{count}} missing R",
+    "understand_btn": "Understood, close"
+  },
+  "data_issues": {
+    "btn_label": "Data Issues",
+    "btn_tooltip": "Data inconsistencies or unconfirmed parameters requiring user attention",
+    "modal_title": "Data Quality Issues",
+    "modal_subtitle": "Trades requiring confirmation or parameter adjustment",
+    "scope_note": "Scope: {{account}} • {{source}}. Checking closed trades without confirmed exit date (regardless of active date range, as their period is indeterminate).",
+    "undated_count_title": "{{count}} trade without confirmed close date",
+    "undated_count_desc": "These trades are closed with a financial result but lack a confirmed exit date. They are included in total KPIs (Net R, Winrate), but excluded from the chronological chart and calendar until a date is set.",
+    "fix_btn": "Fix",
+    "fix_tooltip": "Open trade in editor to adjust parameters",
+    "error_title": "Failed to check data quality",
+    "error_desc": "An error occurred while communicating with the analytics server.",
+    "retry_btn": "Retry",
+    "no_issues_title": "No issues found",
+    "no_issues_desc": "All closed trades in the current sample have confirmed exit dates.",
+    "safe_note": "If you do not remember the exact exit date, you can simply close this window. The system does not invent artificial dates.",
+    "close_btn": "Close"
+  },
+  "kpi": {
+    "net_r": {
+      "label": "Net Realized R",
+      "formula": "Sum of Realized R of all closed executions (including BE = 0R).",
+      "wins_losses": "Wins: +{{wins}}W | Losses: -{{losses}}L"
+    },
+    "expectancy": {
+      "label": "Expectancy (R)",
+      "formula": "(Winrate × Avg Win R) - (Lossrate × Avg Loss R). Expected return per open trade.",
+      "sub": "Mathematical expectancy per trade"
+    },
+    "winrate": {
+      "label": "Winrate",
+      "formula": "Percentage of winning trades out of all decided outcomes (Win + Lose). Break-even trades are excluded from the denominator per industry standard.",
+      "decided": "{{wins}}W / {{total}} Decided"
+    },
+    "profit_factor": {
+      "label": "Profit Factor",
+      "formula": "Gross profit in R divided by gross loss in R (|Gross Win R| / |Gross Loss R|).",
+      "sub": "Gross Win / Gross Loss"
+    },
+    "max_drawdown": {
+      "label": "Max Drawdown",
+      "formula": "Peak-to-trough decline in cumulative R from highest equity point.",
+      "recovery_factor": "Recovery Factor: {{val}}"
+    },
+    "break_even_rate": {
+      "label": "Break-even Rate",
+      "formula": "Percentage of closed trades with 0R return (or BE outcome) among all closed executions.",
+      "sub": "{{count}} break-even trades (0R)"
+    },
+    "completed_executions": {
+      "label": "Completed Executions",
+      "formula": "Total number of closed executions with documented financial results.",
+      "sub": "Ideas: {{ideas}} | Open: {{open}}"
+    },
+    "rolling_expectancy": {
+      "label": "Rolling Expectancy (20)",
+      "formula": "Rolling mathematical expectancy over the last 20 closed executions.",
+      "trend_improving": "Trend: Improving",
+      "trend_deteriorating": "Trend: Deteriorating",
+      "trend_neutral": "Trend: Stable",
+      "insufficient_data": "Trend: Insufficient data"
+    }
+  },
+  "edge": {
+    "text": "{{pct}}% of gross profit generated by top {{trades}} trades ({{pct}}% of gross profit in {{trades}} top executions).",
+    "balanced": "Balanced Edge",
+    "concentrated": "High Concentration",
+    "critical": "Critical Concentration"
+  },
+  "chart": {
+    "title": "Cumulative Realized R",
+    "trades_count": "{{count}} trades",
+    "period": "Period: {{start}} → {{end}}",
+    "cumulative_r_btn": "Cumulative R",
+    "drawdown_btn": "Drawdown",
+    "excluded_trades_badge": "{{count}} trade without date excluded"
+  },
+  "calendar": {
+    "title": "Performance Calendar",
+    "monthly_net_r": "Monthly Net R",
+    "prev_month": "Previous Month",
+    "next_month": "Next Month",
+    "empty_day": "No closed trades on this day"
+  },
+  "monthly": {
+    "title": "Monthly Performance",
+    "empty_title": "No monthly closed data",
+    "empty_desc": "Monthly performance results will appear here once closed trades exist in the sample.",
+    "months_count": "{{count}} months",
+    "in_progress": "In progress"
+  },
+  "performance_evolution": {
+    "title": "PERFORMANCE EVOLUTION",
+    "subtitle": "Comparing the last {{window}} completed trades block against the prior {{window}} executions",
+    "window_label": "WINDOW:",
+    "trades_10": "10 trades",
+    "trades_20": "20 trades",
+    "trades_50": "50 trades",
+    "insufficient_sample": "Insufficient trades ({{current}} of {{target}}) for window size {{target}}",
+    "insufficient_badge": "INSUFFICIENT SAMPLE SIZE",
+    "previous_label": "Prior: {{val}}",
+    "rolling_expectancy_title": "ROLLING EXPECTANCY (N = {{n}})",
+    "rolling_expectancy_desc": "Calculated as average Realized R across a rolling window of {{n}} executions. Demonstrates mathematical edge trajectory over time.",
+    "trend_status": "Trend status:",
+    "trend_improving": "Improving",
+    "trend_deteriorating": "Deteriorating",
+    "trend_neutral": "Neutral",
+    "trend_not_enough": "Insufficient data (< 25 trades)",
+    "discipline_title": "EXECUTION DISCIPLINE (3 PHASES)",
+    "discipline_subtitle": "Tracked independently for each phase (Entry / Management / Exit). Unrated trades are not counted as plan compliance.",
+    "rated_count": "Rated: {{rated}} / {{total}}",
+    "mistakes_title": "TRADING MISTAKES DYNAMICS",
+    "mistakes_subtitle": "Frequency of recurring behavioral missteps and management tags. Categories with highest worsening (+pp) are displayed first.",
+    "categories_count": "{{count}} categories"
+  },
+  "accounts_tab": {
+    "target_progress_title": "Profit Target Progress",
+    "profit_target": "Profit Target",
+    "achieved": "Achieved",
+    "progress": "Progress",
+    "remaining": "Remaining",
+    "target_reached": "Target Reached",
+    "challenge_passed": "Challenge Passed",
+    "table_title": "Trading Accounts Comparison",
+    "col_account": "Account",
+    "col_type": "Type",
+    "col_balance": "Base Balance",
+    "col_target": "Target (%)",
+    "col_progress": "Target Progress",
+    "col_net_r": "Net R",
+    "col_winrate": "Winrate",
+    "col_trades": "Trades",
+    "col_actions": "Actions"
+  }
+}

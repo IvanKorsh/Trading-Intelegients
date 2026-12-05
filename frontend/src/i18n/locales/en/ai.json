@@ -1,0 +1,53 @@
+{
+  "title": "AI Intelligence",
+  "tabs": {
+    "profile": "Trading Profile",
+    "batch": "Batch Analysis",
+    "audit": "Detailed Audit",
+    "models": "Model Settings",
+    "mentor": "AI Mentor"
+  },
+  "profile": {
+    "title": "Psychological & Execution Profile",
+    "subtitle": "Automated discovery of behavioral patterns, risk management adherence and edge drivers",
+    "strengths": "Trading System Strengths",
+    "weaknesses": "Risk Areas & Recurring Mistakes",
+    "biases": "Identified Cognitive Biases",
+    "refresh_btn": "Recalculate Profile",
+    "analyzing": "AI is generating behavioral profile..."
+  },
+  "batch": {
+    "title": "Batch Trades Audit",
+    "subtitle": "In-depth review of execution sequence for discipline, timing and setup edge",
+    "window_select": "Analyzed Window Size",
+    "recent_10": "Last 10 trades",
+    "recent_20": "Last 20 trades",
+    "recent_50": "Last 50 trades",
+    "run_audit_btn": "Run Batch Audit",
+    "in_progress": "Performing comprehensive analysis..."
+  },
+  "audit": {
+    "title": "Detailed Execution Audit",
+    "select_trade": "Select a trade to audit",
+    "plan_compliance": "Plan Compliance: {{score}} / 10",
+    "verdict": "AI Analytical Verdict",
+    "recommendations": "Actionable Lessons for Next Setups",
+    "risk_review": "Risk Management Evaluation"
+  },
+  "models": {
+    "title": "AI Models Configuration",
+    "subtitle": "Manage LLM connections (Ollama, OpenRouter, local and cloud model endpoints)",
+    "active_model": "Active Model for Analysis",
+    "discovery_btn": "Scan Available Models",
+    "temperature": "Generation Temperature",
+    "context_limit": "Context Window Limit",
+    "status_connected": "Connected",
+    "status_disconnected": "Disconnected"
+  },
+  "mentor": {
+    "title": "Interactive AI Trading Mentor",
+    "input_placeholder": "Ask about your discipline, recent drawdown streak or stats...",
+    "send_btn": "Send",
+    "disclaimer": "AI analyzes your historical trade logs and does not provide financial advice or live signals."
+  }
+}

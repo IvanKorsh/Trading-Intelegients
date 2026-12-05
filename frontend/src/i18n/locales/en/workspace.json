@@ -1,0 +1,8 @@
+{
+  "title": "Trading Workspace",
+  "subtitle": "Pre-session preparation, market watchlist and live tracking of setups",
+  "watchlist": "Watchlist",
+  "active_setups": "Active Setups",
+  "pre_session_notes": "Pre-Session Notes",
+  "empty_watchlist": "Watchlist is empty. Add instruments to track market context."
+}

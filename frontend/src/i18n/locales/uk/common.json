@@ -1,0 +1,121 @@
+{
+  "app": {
+    "title": "TRADING INTELLIGENCE",
+    "version": "V2",
+    "theme_classic": "Classic",
+    "theme_midnight": "Midnight Glass"
+  },
+  "nav": {
+    "analytics": "Analytics",
+    "journal": "Journal",
+    "ai": "AI Intelligence",
+    "review": "Review",
+    "workspace": "Workspace",
+    "import": "Import",
+    "editor": "Trade Editor"
+  },
+  "actions": {
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "close": "Закрити",
+    "delete": "Видалити",
+    "edit": "Редагувати",
+    "refresh": "Оновити",
+    "apply": "Застосувати",
+    "reset": "Скинути",
+    "confirm": "Підтвердити",
+    "back": "Назад",
+    "next": "Далі",
+    "done": "Готово",
+    "loading": "Завантаження...",
+    "search": "Пошук...",
+    "filter": "Фільтр",
+    "view": "Переглянути",
+    "select": "Обрати",
+    "all": "Всі",
+    "understand_close": "Зрозуміло, закрити"
+  },
+  "status": {
+    "win": "Win",
+    "lose": "Lose",
+    "be": "BE",
+    "open": "Open",
+    "missed": "Missed",
+    "closed": "Закрита",
+    "in_progress": "В процесі",
+    "draft": "Чернетка",
+    "active": "Активний",
+    "completed": "Завершено",
+    "failed": "Помилка",
+    "profitable": "Прибутковий",
+    "losing": "Збитковий",
+    "neutral": "Нейтральний"
+  },
+  "direction": {
+    "long": "Long",
+    "short": "Short"
+  },
+  "time_filter": {
+    "all_time": "Весь час",
+    "days_30": "30 днів",
+    "days_90": "90 днів",
+    "ytd": "YTD"
+  },
+  "metrics": {
+    "net_r": "Net Realized R",
+    "expectancy": "Expectancy",
+    "winrate": "Winrate",
+    "profit_factor": "Profit Factor",
+    "max_drawdown": "Max Drawdown",
+    "recovery_factor": "Recovery Factor",
+    "break_even_rate": "Break-even Rate",
+    "trades_count": "Угод",
+    "sample_size": "Розмір вибірки"
+  },
+  "calendar": {
+    "weekdays": {
+      "mon": "Пн",
+      "tue": "Вт",
+      "wed": "Ср",
+      "thu": "Чт",
+      "fri": "Пт",
+      "sat": "Сб",
+      "sun": "Нд"
+    },
+    "months": {
+      "jan": "Січень",
+      "feb": "Лютий",
+      "mar": "Березень",
+      "apr": "Квітень",
+      "may": "Травень",
+      "jun": "Червень",
+      "jul": "Липень",
+      "aug": "Серпень",
+      "sep": "Вересень",
+      "oct": "Жовтень",
+      "nov": "Листопад",
+      "dec": "Грудень"
+    }
+  },
+  "account": {
+    "selector_label": "Рахунок:",
+    "all_accounts": "Всі рахунки",
+    "all_instruments": "Всі інструменти"
+  },
+  "errors": {
+    "generic": "Виникла непередбачена помилка. Спробуйте ще раз.",
+    "network": "Помилка зв'язку із сервером. Перевірте з'єднання.",
+    "not_found": "Запитуваний ресурс не знайдено."
+  },
+  "trade_source": {
+    "label": "Джерело угод",
+    "native": "Нативні",
+    "all": "Усі",
+    "imported": "Імпортовані",
+    "native_hint": "Тільки угоди, створені в V2 (оцінка поточної дисципліни)",
+    "all_hint": "Усі угоди (нативні + імпортовані)",
+    "imported_hint": "Історичні угоди, імпортовані з Notion",
+    "small_sample_badge": "Мала вибірка",
+    "small_sample_warning": "Мала статистична вибірка (менше 20 угод). Показники мають попередній характер."
+  }
+}

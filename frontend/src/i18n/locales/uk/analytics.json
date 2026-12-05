@@ -1,0 +1,171 @@
+{
+  "subnav": {
+    "overview": "Overview",
+    "performance": "Performance",
+    "markets": "Markets",
+    "strategies": "Strategies",
+    "time": "Time",
+    "risk": "Risk",
+    "accounts": "Accounts",
+    "execution_metric_note": "Метрики виконань (Executions) за датою закриття"
+  },
+  "notice": {
+    "about_data_btn": "Про дані",
+    "about_data_tooltip": "Методологія розрахунку, історичні fallback-дати та правила вибірки",
+    "historical_pill": "Особливості історичних даних ({{count}})",
+    "historical_tooltip": "Натисніть для перегляду деталей датувань історичних угод",
+    "missing_date_pill": "Без дати: {{count}}",
+    "missing_date_tooltip": "{{count}} виконань без підтвердженої дати виключено з таймлайну",
+    "modal_title": "Про дані та методологію",
+    "modal_subtitle": "Особливості історичного імпорту, хронології та метрик виконань",
+    "chronology_title": "Хронологія та дати закриття",
+    "fallback_count_badge": "{{count}} fallback-угод",
+    "chronology_desc": "У первинному Notion-журналі для більшості закритих угод фіксувалася лише дата входу (trade_date), а поле exit_date було відсутнє. Для забезпечення коректної роботи календаря, місячної динаміки та кривої капіталу система використовує детерміноване правило: для завершених імпортованих угод без дати виходу застосовується дата входу як effective analytics date.",
+    "actual_exit_label": "Фактична exit_date:",
+    "actual_exit_val": "{{count}} угод",
+    "fallback_date_label": "Дата угоди (fallback):",
+    "fallback_date_val": "{{count}} угод",
+    "methodology_title": "Метрики виконань (Executions) за датою закриття",
+    "methodology_desc": "Усі аналітичні показники, вінрейт, очікування та крива дохідності розраховуються на рівні окремих виконань (executions) та вибудовуються за датою їх закриття (exit date або fallback). Це дозволяє об'єктивно оцінювати кожне окреме торгове рішення.",
+    "missing_alert_title": "Виконання без підтвердженої дати ({{count}})",
+    "missing_alert_desc": "У вибірці є {{count}} нативне виконання без будь-якої підтвердженої дати виходу. Воно враховане в загальних фінансових KPI (Net R, Winrate), але виключене з часового календаря та графіка капіталу.",
+    "completeness_title": "Цілісність фінансових результатів (R & PnL)",
+    "completeness_full": "100% заповнено",
+    "completeness_missing": "{{count}} без R",
+    "understand_btn": "Зрозуміло, закрити"
+  },
+  "data_issues": {
+    "btn_label": "Проблеми даних",
+    "btn_tooltip": "Невідповідності або непідтверджені параметри угод, що потребують уваги",
+    "modal_title": "Проблеми даних",
+    "modal_subtitle": "Угоди, які потребують підтвердження або виправлення параметрів",
+    "scope_note": "Вибірка: {{account}} • {{source}}. Перевіряються закриті угоди без підтвердженої дати закриття (незалежно від часового діапазону, оскільки їхній період не визначено).",
+    "undated_count_title": "{{count}} угода без підтвердженої дати закриття",
+    "undated_count_desc": "Ці угоди закриті з фінансовим результатом, але не мають дати виходу. Вони враховані в загальних підсумках (Net R, Winrate), проте виключені з хронологічного графіка та календаря до встановлення дати.",
+    "fix_btn": "Виправити",
+    "fix_tooltip": "Відкрити угоду для редагування",
+    "error_title": "Не вдалося перевірити якість даних",
+    "error_desc": "Виникла помилка під час зв'язку із сервером аналітики.",
+    "retry_btn": "Повторити",
+    "no_issues_title": "Проблем не виявлено",
+    "no_issues_desc": "Усі закриті угоди поточної вибірки мають коректні підтверджені дати.",
+    "safe_note": "Якщо точна дата закриття невідома, ви можете закрити це вікно. Система не вигадує штучні дати автоматично.",
+    "close_btn": "Закрити"
+  },
+  "kpi": {
+    "net_r": {
+      "label": "Net Realized R",
+      "formula": "Сума Realized R усіх закритих виконань (включно з BE = 0R).",
+      "wins_losses": "Прибуток: +{{wins}}W | Збиток: -{{losses}}L"
+    },
+    "expectancy": {
+      "label": "Expectancy (R)",
+      "formula": "(Winrate × Avg Win R) - (Lossrate × Avg Loss R). Очікуваний виграш на кожну відкриту угоду.",
+      "sub": "Мат. сподівання на угоду"
+    },
+    "winrate": {
+      "label": "Winrate",
+      "formula": "Відсоток прибуткових угод серед усіх результативних (Win + Lose). Угоди в нуль (BE) виключені зі знаменника за стандартом індустрії.",
+      "decided": "{{wins}}W / {{total}} Decided"
+    },
+    "profit_factor": {
+      "label": "Profit Factor",
+      "formula": "Валовий прибуток у R поділений на валовий збиток у R (|Gross Win R| / |Gross Loss R|).",
+      "sub": "Gross Win / Gross Loss"
+    },
+    "max_drawdown": {
+      "label": "Max Drawdown",
+      "formula": "Максимальне просідання кривої капіталу від попереднього локального піку в R.",
+      "recovery_factor": "Recovery Factor: {{val}}"
+    },
+    "break_even_rate": {
+      "label": "Break-even Rate",
+      "formula": "Відсоток закритих угод з результатом 0R (або статусом BE) від усіх закритих виконань.",
+      "sub": "{{count}} угод у нуль (0R)"
+    },
+    "completed_executions": {
+      "label": "Завершені виконання",
+      "formula": "Загальна кількість закритих виконань із зафіксованим фінансовим результатом.",
+      "sub": "Ідей: {{ideas}} | Відкрито: {{open}}"
+    },
+    "rolling_expectancy": {
+      "label": "Rolling Expectancy (20)",
+      "formula": "Ковзне математичне сподівання за останні 20 закритих угод. Відображає поточну форму торгового процесу.",
+      "trend_improving": "Тренд: Покращення",
+      "trend_deteriorating": "Тренд: Погіршення",
+      "trend_neutral": "Тренд: Стабільний",
+      "insufficient_data": "Тренд: Недостатньо даних"
+    }
+  },
+  "edge": {
+    "text": "{{pct}}% валового прибутку згенеровано {{trades}} найкращими угодами ({{pct}}% валового прибутку в {{trades}} топ-виконаннях).",
+    "balanced": "Збалансований край",
+    "concentrated": "Висока концентрація",
+    "critical": "Критична концентрація"
+  },
+  "chart": {
+    "title": "Cumulative Realized R",
+    "trades_count": "{{count}} угод",
+    "period": "Період: {{start}} → {{end}}",
+    "cumulative_r_btn": "Cumulative R",
+    "drawdown_btn": "Drawdown",
+    "excluded_trades_badge": "{{count}} угоду без дати виключено"
+  },
+  "calendar": {
+    "title": "Календар результатів",
+    "monthly_net_r": "Місячний Net R",
+    "prev_month": "Попередній місяць",
+    "next_month": "Наступний місяць",
+    "empty_day": "Немає закритих угод у цей день"
+  },
+  "monthly": {
+    "title": "Результати за місяцями (Monthly Performance)",
+    "empty_title": "Немає місячних даних закриття",
+    "empty_desc": "Тут з'являться помісячні результати, коли з'являться закриті угоди у вибірці.",
+    "months_count": "{{count}} місяців",
+    "in_progress": "В процесі"
+  },
+  "performance_evolution": {
+    "title": "ДИНАМІКА РЕЗУЛЬТАТИВНОСТІ (PERFORMANCE EVOLUTION)",
+    "subtitle": "Порівняння блоку останніх {{window}} завершених угод із попередніми {{window}} виконаннями",
+    "window_label": "ВІКНО:",
+    "trades_10": "10 угод",
+    "trades_20": "20 угод",
+    "trades_50": "50 угод",
+    "insufficient_sample": "Недостатньо угод ({{current}} із {{target}}) для вікна розміром {{target}}",
+    "insufficient_badge": "НЕДОСТАТНІЙ РОЗМІР ВИБІРКИ",
+    "previous_label": "Попередні: {{val}}",
+    "rolling_expectancy_title": "КОВЗНЕ МАТОЧІКУВАННЯ (ROLLING EXPECTANCY, N = {{n}})",
+    "rolling_expectancy_desc": "Розраховується як середній Realized R у ковзному вікні розміром {{n}} виконань. Показує динаміку математичного сподівання в часі, а не накопичений прибуток.",
+    "trend_status": "Статус тренду:",
+    "trend_improving": "Покращення",
+    "trend_deteriorating": "Погіршення",
+    "trend_neutral": "Нейтральний",
+    "trend_not_enough": "Недостатньо даних (< 25 угод)",
+    "discipline_title": "ДИСЦИПЛІНА ВИКОНАННЯ (3 ФАЗИ)",
+    "discipline_subtitle": "Облік ведеться окремо для кожної фази (Вхід / Супровід / Вихід). Неоцінені угоди (unrated) не прирівнюються до виконання плану.",
+    "rated_count": "Оцінено: {{rated}} / {{total}}",
+    "mistakes_title": "ДИНАМІКА ТОРГОВИХ ПОМИЛОК (MISTAKES)",
+    "mistakes_subtitle": "Частота повторюваних поведінкових помилок та маркерів супроводу. Категорії з найбільшим погіршенням (+pp) відображаються першими.",
+    "categories_count": "{{count}} категорій"
+  },
+  "accounts_tab": {
+    "target_progress_title": "Прогрес до цілі",
+    "profit_target": "Ціль прибутку",
+    "achieved": "Досягнуто",
+    "progress": "Прогрес",
+    "remaining": "Залишилося",
+    "target_reached": "Ціль досягнуто",
+    "challenge_passed": "Челендж завершено",
+    "table_title": "Порівняння торгових рахунків",
+    "col_account": "Рахунок",
+    "col_type": "Тип",
+    "col_balance": "Базовий баланс",
+    "col_target": "Ціль (%)",
+    "col_progress": "Прогрес виконання",
+    "col_net_r": "Net R",
+    "col_winrate": "Winrate",
+    "col_trades": "Угоди",
+    "col_actions": "Дії"
+  }
+}

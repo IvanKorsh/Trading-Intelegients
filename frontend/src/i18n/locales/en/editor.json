@@ -1,0 +1,76 @@
+{
+  "title_new": "New Trade Idea",
+  "title_edit": "Edit Trade Idea #{{id}}",
+  "subtitle_new": "Create and edit trading idea",
+  "subtitle_edit": "Update trade parameters, executions, and analytics",
+  "sections": {
+    "instrument_status": "Instrument & Status",
+    "instrument_status_desc": "Asset selection, quick presets, and execution status",
+    "strategy": "Trading Strategy",
+    "strategy_desc": "System rules and entry model classification",
+    "factors": "Setup Factors (Confluence)",
+    "factors_desc": "Key technical confirmations and entry conditions",
+    "context": "Setup Context",
+    "context_desc": "Title, technical narrative, or additional notes",
+    "workspace": "Analysis Workspace",
+    "workspace_desc": "Timeframes, chart attachments, and trade breakdown",
+    "executions": "Account Executions",
+    "executions_desc": "Account positions, risk management, and realized performance"
+  },
+  "idea_section": {
+    "title": "Trade Idea Metadata",
+    "instrument": "Instrument",
+    "category": "Category",
+    "strategy": "Strategy",
+    "direction": "Direction",
+    "idea_status": "Idea Status",
+    "description": "Setup Context & Description",
+    "playbook_checkbox": "Playbook Example",
+    "playbook_notes": "Playbook Notes"
+  },
+  "execution_section": {
+    "title": "Executions",
+    "add_btn": "Add Execution",
+    "account": "Trading Account",
+    "entry_date": "Entry Date",
+    "entry_time": "Entry Time",
+    "exit_date": "Exit Date",
+    "exit_time": "Exit Time",
+    "actual_risk": "Risk Per Trade (%)",
+    "target_pct": "Target (%)",
+    "realized_r": "Realized R",
+    "pnl_amount": "PnL (USD)",
+    "planned_rr": "Planned RR",
+    "result": "Execution Result",
+    "session": "Trading Session",
+    "management_tags": "Management Tags",
+    "exit_reason": "Exit Reason",
+    "delete_execution": "Remove Execution",
+    "comment_label": "Execution Comment",
+    "comment_placeholder": "What happened during the trade? Why did you make this decision? Any mistakes or takeaways?",
+    "comment_optional": "Optional"
+  },
+  "discipline": {
+    "title": "Execution Discipline Rating",
+    "entry": "Entry Rule Adherence",
+    "management": "Management Rule Adherence",
+    "exit": "Exit Rule Adherence",
+    "rated_followed": "Followed Plan",
+    "rated_violated": "Violated Plan",
+    "unrated": "Unrated"
+  },
+  "attachments": {
+    "title": "Screenshots & Charts",
+    "upload_hint": "Drag and drop images or click to select",
+    "tag_htf": "Higher Timeframe",
+    "tag_ltf": "Lower Timeframe",
+    "tag_exec": "Execution",
+    "tag_close": "Close / Review"
+  },
+  "actions": {
+    "save_btn": "Save Trade Idea",
+    "update_btn": "Update Trade Idea",
+    "cancel_btn": "Cancel",
+    "saving": "Saving..."
+  }
+}

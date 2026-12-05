@@ -1,0 +1,76 @@
+{
+  "title_new": "Нова торгова ідея",
+  "title_edit": "Редагування ідеї #{{id}}",
+  "subtitle_new": "Створення та редагування торгової ідеї",
+  "subtitle_edit": "Оновлення параметрів, виконання та аналітики угоди",
+  "sections": {
+    "instrument_status": "Інструмент і статус",
+    "instrument_status_desc": "Вибір торгового активу, швидкі пресети та стан виконання",
+    "strategy": "Торгова стратегія",
+    "strategy_desc": "Правила торгової системи та класифікація моделі входу",
+    "factors": "Фактори сетапу (Конфлюенс)",
+    "factors_desc": "Ключові технічні підтвердження та передумови угоди",
+    "context": "Контекст сетапу",
+    "context_desc": "Заголовок, технічний наратив або додатковий коментар",
+    "workspace": "Робоча область аналізу",
+    "workspace_desc": "Таймфрейми, графічні матеріали та аналітичний розбір",
+    "executions": "Торгові виконання на рахунках",
+    "executions_desc": "Облік відкритих або закритих позицій, ризику та результатів"
+  },
+  "idea_section": {
+    "title": "Параметри торгової ідеї",
+    "instrument": "Інструмент",
+    "category": "Категорія",
+    "strategy": "Стратегія",
+    "direction": "Напрямок",
+    "idea_status": "Статус ідеї",
+    "description": "Опис сетапу та контекст",
+    "playbook_checkbox": "Зразок у Playbook",
+    "playbook_notes": "Нотатки для Playbook"
+  },
+  "execution_section": {
+    "title": "Торгові виконання (Executions)",
+    "add_btn": "Додати виконання",
+    "account": "Торговий рахунок",
+    "entry_date": "Дата входу",
+    "entry_time": "Час входу",
+    "exit_date": "Дата виходу",
+    "exit_time": "Час виходу",
+    "actual_risk": "Ризик на угоду (%)",
+    "target_pct": "Ціль прибутку (%)",
+    "realized_r": "Realized R",
+    "pnl_amount": "PnL (USD)",
+    "planned_rr": "Planned RR",
+    "result": "Результат виконання",
+    "session": "Торгова сесія",
+    "management_tags": "Теги супроводу",
+    "exit_reason": "Причина виходу",
+    "delete_execution": "Видалити виконання",
+    "comment_label": "Коментар до виконання",
+    "comment_placeholder": "Що відбулося під час угоди? Чому прийняв рішення? Які помилки або висновки?",
+    "comment_optional": "Необов'язково"
+  },
+  "discipline": {
+    "title": "Оцінка дисципліни трейдера",
+    "entry": "Дотримання правил входу",
+    "management": "Дотримання правил супроводу",
+    "exit": "Дотримання правил виходу",
+    "rated_followed": "За планом",
+    "rated_violated": "Порушення",
+    "unrated": "Не оцінено"
+  },
+  "attachments": {
+    "title": "Скриншоти та графічні матеріали",
+    "upload_hint": "Перетягніть зображення або клікніть для вибору",
+    "tag_htf": "Higher Timeframe",
+    "tag_ltf": "Lower Timeframe",
+    "tag_exec": "Execution",
+    "tag_close": "Close / Review"
+  },
+  "actions": {
+    "save_btn": "Зберегти торгову ідею",
+    "update_btn": "Оновити зміни",
+    "cancel_btn": "Скасувати",
+    "saving": "Збереження..."
+  }
+}

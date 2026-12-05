@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "./styles/midnight-glass.css";
+
+@theme {
+  --color-surface-app: #0d0e10;
+  --color-surface-panel: #161719;
+  --color-surface-elevated: #1c1d20;
+  --color-surface-input: #121315;
+  --color-border-subtle: #26282c;
+  --color-border-active: #3e4147;
+  --color-text-primary: #ededed;
+  --color-text-secondary: #8a8d93;
+  --color-text-muted: #5a5d64;
+  --color-accent-win: #34d399;
+  --color-accent-loss: #f87171;
+  --color-accent-warn: #fbbf24;
+}
+
+@layer base {
+  body {
+    background-color: #0d0e10;
+    color: #ededed;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Custom subtle scrollbar in neutral graphite */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d0e10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #26282c;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3e4147;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.99); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.12s ease-out forwards;
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Historical Trade Import",
+  "tabs": {
+    "upload": "Upload",
+    "schema": "Schema Mapping",
+    "dry_run": "Dry Run Analysis",
+    "history": "Batch History"
+  },
+  "upload": {
+    "dropzone_title": "Drag and drop archive or file here, or click to browse",
+    "supported_formats": "Supported formats: .zip archives (with screenshots), .csv and .json files (up to 1,000 files limit)",
+    "selected_file": "Selected file: {{filename}} ({{size}})",
+    "upload_btn": "Upload and proceed to mapping",
+    "uploading": "Uploading and extracting archive..."
+  },
+  "schema": {
+    "title": "Column Mapping (Schema Mapping)",
+    "subtitle": "Map source file columns to Trading Intelligence standard schema",
+    "auto_detect_btn": "Auto-Detect Columns",
+    "source_col": "File Column",
+    "target_field": "System Field",
+    "sample_val": "Sample Value",
+    "proceed_dry_run": "Proceed to Dry Run Validation"
+  },
+  "dry_run": {
+    "title": "Pre-import Validation (Dry Run)",
+    "subtitle": "Verify data validity, identify duplicates, and confirm integrity prior to database commit",
+    "total_rows": "Total Rows",
+    "valid_rows": "Valid for Import",
+    "duplicates": "Duplicates",
+    "warnings": "Warnings",
+    "errors": "Critical Errors",
+    "proceed_import": "Execute Import",
+    "duplicate_note": "Rows recognized as duplicates will be safely skipped.",
+    "importing": "Writing trade records to database..."
+  },
+  "account_mapping": {
+    "title": "Trading Account Mapping",
+    "subtitle": "Match account identifiers from file to system trading accounts",
+    "file_account": "Account in File",
+    "system_account": "System Account",
+    "auto_matched": "Auto-matched",
+    "manual_select": "Select account from list"
+  },
+  "attachments": {
+    "title": "Attachment Inspector",
+    "mapped_count": "Mapped attachments: {{count}}",
+    "missing_count": "Missing files: {{count}}",
+    "no_attachments_found": "No screenshot attachments detected in this archive"
+  },
+  "history": {
+    "title": "Import Batches History",
+    "col_id": "ID",
+    "col_filename": "File Name",
+    "col_date": "Import Date",
+    "col_status": "Status",
+    "col_total": "Total Rows",
+    "col_imported": "Imported",
+    "col_actions": "Actions",
+    "rollback_btn": "Rollback",
+    "rollback_confirm_title": "Rollback import batch #{{id}}?",
+    "rollback_confirm_msg": "All imported trades, executions and attachment files associated with this batch will be permanently removed. Native user trades remain completely untouched."
+  }
+}

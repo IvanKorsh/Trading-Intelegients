@@ -1,0 +1,98 @@
+{
+  "title": "Журнал угод",
+  "actions": {
+    "new_trade": "Нова торгова ідея",
+    "quick_close": "Швидке закриття",
+    "edit": "Редагувати",
+    "delete": "Видалити",
+    "view_detail": "Деталі",
+    "expand": "Розгорнути",
+    "collapse": "Згорнути",
+    "daily_notes": "Нотатки днів"
+  },
+  "table": {
+    "col_symbol": "Інструмент",
+    "col_date": "Дата угоди",
+    "col_direction": "Напрямок",
+    "col_account": "Рахунок",
+    "col_strategy": "Стратегія",
+    "col_result": "Результат",
+    "col_realized_r": "Realized R",
+    "col_pnl": "PnL ($)",
+    "col_rr": "Planned RR",
+    "col_tags": "Теги",
+    "col_actions": "Дії",
+    "no_trades": "Угод не знайдено за заданими критеріями",
+    "loading": "Завантаження журналу..."
+  },
+  "filters": {
+    "search_placeholder": "Пошук за інструментом, нотатками...",
+    "direction_label": "Напрямок",
+    "result_label": "Результат",
+    "account_label": "Рахунок",
+    "strategy_label": "Стратегія",
+    "sort_label": "Сортування",
+    "sort_newest": "Найновіші спочатку (Newest First)",
+    "sort_oldest": "Найстаріші спочатку (Oldest First)",
+    "reset_filters": "Скинути фільтри"
+  },
+  "pagination": {
+    "page_info": "Сторінка {{page}} з {{total}}",
+    "shown_info": "Показано {{from}}-{{to}} з {{total}} угод"
+  },
+  "detail": {
+    "title": "Деталі торгової ідеї #{{id}}",
+    "executions_title": "Торгові виконання (Executions)",
+    "market_analysis": "Аналіз ринку",
+    "trading_plan": "Торговий план",
+    "notes": "Нотатки трейдера",
+    "attachments": "Графіки та скриншоти",
+    "no_attachments": "Немає прикріплених зображень до цієї угоди",
+    "discipline_ratings": "Оцінка дисципліни",
+    "entry_phase": "Вхід",
+    "management_phase": "Супровід",
+    "exit_phase": "Вихід"
+  },
+  "quick_close": {
+    "title": "Швидке закриття угоди",
+    "subtitle": "Фіксація результату виконання без повного редагування",
+    "select_result": "Оберіть результат",
+    "exit_date": "Дата закриття",
+    "exit_time": "Час закриття",
+    "realized_r": "Realized R",
+    "pnl_amount": "PnL (USD)",
+    "exit_reason": "Причина закриття",
+    "submit": "Зафіксувати закриття"
+  },
+  "delete_modal": {
+    "title": "Видалити торгову ідею #{{id}}?",
+    "message": "Цю дію неможливо скасувати. Усі виконання, вкладення та коментарі будуть назавжди видалені з бази даних.",
+    "confirm_btn": "Так, видалити",
+    "cancel_btn": "Скасувати"
+  },
+  "daily_notes": {
+    "title": "Щоденник торгових днів",
+    "history_title": "Історія щоденних нотаток",
+    "button": "Нотатки днів",
+    "field_label": "Нотатка дня",
+    "today_note": "Нотатка за сьогодні",
+    "placeholder": "Що сьогодні вийшло? Де помилився? Що врахувати завтра?",
+    "saving": "Збереження...",
+    "saved": "Збережено",
+    "editing": "Редагується",
+    "error": "Помилка збереження",
+    "empty_history": "Ще немає збережених нотаток",
+    "empty_history_sub": "Оберіть будь-який торговий день або створіть нотатку за сьогодні.",
+    "empty_search": "Нотаток за запитом не знайдено",
+    "delete_confirm": "Ви дійсно бажаєте видалити цю нотатку?",
+    "search_placeholder": "Пошук у нотатках...",
+    "filter_all_months": "Всі місяці",
+    "day_summary": "Підсумок дня",
+    "trades": "угод",
+    "scope_native_all": "Native угоди • Всі рахунки",
+    "scope_analytics": "Активні фільтри Analytics",
+    "no_trades_day": "Угод у цей день не зафіксовано",
+    "delete_btn": "Видалити нотатку",
+    "close": "Закрити"
+  }
+}

@@ -1,0 +1,147 @@
+/* =========================================================
+   MIDNIGHT GLASS DESIGN SYSTEM (VARIANT B - LAYERED LIQUID GLASS)
+   Strictly scoped under .theme-midnight-glass
+   Does NOT bleed or alter Classic UI styles.
+   ========================================================= */
+
+.theme-midnight-glass {
+  /* Variant B Layered Ambient Illumination Background */
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(38, 90, 185, 0.26), transparent 55%),
+    radial-gradient(ellipse at 88% 65%, rgba(56, 189, 248, 0.16), transparent 50%),
+    radial-gradient(ellipse at 12% 55%, rgba(99, 102, 241, 0.15), transparent 50%),
+    linear-gradient(145deg, #070D18 0%, #0C162A 50%, #070D18 100%) !important;
+  background-attachment: fixed !important;
+  color: #F1F5F9;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* Base Liquid Glass Card / Panel */
+.theme-midnight-glass .liquid-glass,
+.theme-midnight-glass .glass-panel {
+  background: linear-gradient(
+    140deg,
+    rgba(34, 64, 114, 0.30) 0%,
+    rgba(12, 22, 42, 0.36) 100%
+  ) !important;
+  backdrop-filter: blur(24px) saturate(175%) contrast(106%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(175%) contrast(106%) !important;
+  border: 1px solid rgba(185, 225, 255, 0.28) !important;
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.28),
+    inset 0 0 22px rgba(50, 120, 246, 0.10),
+    0 18px 42px rgba(0, 0, 0, 0.45) !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-midnight-glass .glass-panel:hover,
+.theme-midnight-glass .liquid-glass:hover {
+  background: linear-gradient(
+    140deg,
+    rgba(42, 76, 132, 0.38) 0%,
+    rgba(16, 28, 52, 0.44) 100%
+  ) !important;
+  border-color: rgba(200, 235, 255, 0.36) !important;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.35),
+    inset 0 0 26px rgba(50, 120, 246, 0.16),
+    0 22px 48px rgba(0, 0, 0, 0.52) !important;
+}
+
+/* Elevated Liquid Glass (Modals, Overlays, Dropdowns) */
+.theme-midnight-glass .liquid-glass-elevated,
+.theme-midnight-glass .glass-panel-elevated {
+  background: linear-gradient(
+    140deg,
+    rgba(45, 80, 140, 0.45) 0%,
+    rgba(18, 30, 56, 0.55) 100%
+  ) !important;
+  backdrop-filter: blur(28px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(180%) !important;
+  border: 1px solid rgba(200, 230, 255, 0.32) !important;
+  box-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.32),
+    inset 0 0 28px rgba(50, 120, 246, 0.15),
+    0 26px 55px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Subtle Glass (Secondary widgets, toolbars, inner cards) */
+.theme-midnight-glass .subtle-glass {
+  background: linear-gradient(
+    140deg,
+    rgba(24, 48, 86, 0.24) 0%,
+    rgba(10, 18, 36, 0.30) 100%
+  ) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border: 1px solid rgba(175, 210, 255, 0.20) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 10px 26px rgba(0, 0, 0, 0.35) !important;
+  transition: all 0.18s ease-out;
+}
+
+/* Form Inputs and Selects */
+.theme-midnight-glass .glass-input {
+  background-color: rgba(10, 19, 35, 0.75) !important;
+  border: 1px solid rgba(165, 193, 235, 0.20) !important;
+  color: #F1F5F9 !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.theme-midnight-glass .glass-input:focus {
+  border-color: #3278F6 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1.5px rgba(50, 120, 246, 0.4) !important;
+}
+
+/* Subtle Scrollbar inside Midnight Glass */
+.theme-midnight-glass ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.theme-midnight-glass ::-webkit-scrollbar-track {
+  background: transparent;
+}
+.theme-midnight-glass ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+.theme-midnight-glass ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Modals & Dialogs inside Midnight Glass (FIX-01: Near-opaque inner surface to eliminate bleed-through) */
+.theme-midnight-glass [data-testid="trade-detail-modal"],
+.theme-midnight-glass [data-testid="quick-close-modal"] {
+  background: linear-gradient(
+    145deg,
+    rgba(10, 17, 32, 0.98) 0%,
+    rgba(6, 11, 22, 0.99) 100%
+  ) !important;
+  backdrop-filter: blur(32px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(32px) saturate(190%) !important;
+  border: 1px solid rgba(185, 220, 255, 0.24) !important;
+  box-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.18),
+    inset 0 0 28px rgba(50, 120, 246, 0.08),
+    0 28px 70px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* =========================================================
+   HARMONIZED CLASSIC FALLBACK WRAPPER (FIX-03)
+   Ensures unmigrated Classic views blend smoothly with Midnight Glass
+   Without modifying Classic UI component files or affecting Classic theme mode!
+   ========================================================= */
+.theme-midnight-glass .classic-fallback-wrapper .bg-\[\#161719\],
+.theme-midnight-glass .classic-fallback-wrapper .bg-\[\#121315\],
+.theme-midnight-glass .classic-fallback-wrapper .bg-\[\#1c1d20\] {
+  background-color: rgba(12, 20, 36, 0.85) !important;
+  border-color: rgba(165, 193, 235, 0.16) !important;
+}
+
+.theme-midnight-glass .classic-fallback-wrapper .border-\[\#26282c\],
+.theme-midnight-glass .classic-fallback-wrapper .border-\[\#2d3036\] {
+  border-color: rgba(165, 193, 235, 0.14) !important;
+}
